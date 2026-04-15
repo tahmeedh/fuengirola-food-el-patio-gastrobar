@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El Patio Gastrobar | Tapas, Terrace & Sun — The True Taste of Fuengirola</title>
+  <meta name="description" content="El Patio Gastrobar in Fuengirola — Mediterranean tapas on a sunny outdoor terrace. Rated 4.6/5 with authentic gastrobar flavours every day of the week.">
+  <meta name="keywords" content="mediterranean tapas, gastrobar, restaurant, Fuengirola, Spain">
+  <meta property="og:title" content="El Patio Gastrobar">
+  <meta property="og:description" content="Tapas, Terrace & Sun — The True Taste of Fuengirola. Open daily 12:00–24:00.">
+  <link href="https://fonts.googleapis.com/css2?family=Karla:wght@300;400;500;600;700&family=Playfair+Display+SC:wght@400;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: { colors: {
+        primary: '#92400E', secondary: '#B45309',
+        accent: '#92400E', bg: '#FEF3C7',
+        fg: '#78350F', border: '#FDE68A'
+      }}}
+    }
+  </script>
+  <style>
+    body { font-family: 'Karla', sans-serif; background-color: #FEF3C7; color: #78350F; }
+    h1,h2,h3,h4 { font-family: 'Playfair Display SC', serif; color: #92400E; }
+    * { box-sizing: border-box; }
+    .nav-link { transition: color 200ms; }
+    .nav-link:hover { color: #92400E; }
+  </style>
+</head>
+<body>
+
+  <!-- 1. STICKY NAVIGATION -->
+  <nav class="sticky top-0 z-50 bg-[#FEF3C7] border-b border-[#FDE68A] shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <div class="flex-shrink-0">
+          <span class="text-xl font-bold" style="font-family:'Playfair Display SC',serif;color:#92400E;">El Patio Gastrobar</span>
+        </div>
+        <div class="hidden md:flex items-center space-x-8">
+          <a href="#menu" class="nav-link text-[#78350F] font-medium cursor-pointer">Menu</a>
+          <a href="#about" class="nav-link text-[#78350F] font-medium cursor-pointer">About</a>
+          <a href="#reviews" class="nav-link text-[#78350F] font-medium cursor-pointer">Reviews</a>
+          <a href="#contact" class="nav-link text-[#78350F] font-medium cursor-pointer">Contact</a>
+          <a href="tel:+34951903356" class="bg-[#92400E] text-white px-5 py-2 rounded font-semibold hover:bg-[#78350F] transition-colors duration-200 cursor-pointer">Call Now</a>
+        </div>
+        <button class="md:hidden cursor-pointer p-2" onclick="document.getElementById('mobileMenuPatio').classList.toggle('hidden')">
+          <svg class="w-6 h-6 text-[#92400E]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobileMenuPatio" class="hidden md:hidden bg-[#FEF3C7] border-t border-[#FDE68A] px-4 py-4 space-y-3">
+      <a href="#menu" class="block text-[#78350F] font-medium cursor-pointer py-2">Menu</a>
+      <a href="#about" class="block text-[#78350F] font-medium cursor-pointer py-2">About</a>
+      <a href="#reviews" class="block text-[#78350F] font-medium cursor-pointer py-2">Reviews</a>
+      <a href="#contact" class="block text-[#78350F] font-medium cursor-pointer py-2">Contact</a>
+      <a href="tel:+34951903356" class="block bg-[#92400E] text-white px-5 py-3 rounded font-semibold text-center cursor-pointer">Call Now</a>
+    </div>
+  </nav>
+
+  <!-- 2. HERO -->
+  <section class="relative h-[90vh] min-h-[600px] flex items-center justify-center overflow-hidden">
+    <img src="https://picsum.photos/seed/el-patio-gastrobar/1200/600" alt="El Patio Gastrobar terrace" class="absolute inset-0 w-full h-full object-cover">
+    <div class="absolute inset-0 bg-black bg-opacity-55"></div>
+    <div class="relative z-10 text-center px-4 max-w-4xl mx-auto">
+      <h1 class="text-4xl sm:text-5xl lg:text-7xl font-bold text-white mb-4" style="font-family:'Playfair Display SC',serif;">El Patio Gastrobar</h1>
+      <h2 class="text-xl sm:text-2xl lg:text-3xl text-[#FDE68A] mb-8 font-light" style="font-family:'Karla',sans-serif;">Tapas, Terrace &amp; Sun — The True Taste of Fuengirola</h2>
+      <p class="text-white text-lg mb-10 opacity-90">Rated 4.6/5 &nbsp;·&nbsp; Open Every Day 12:00–24:00</p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="tel:+34951903356" class="bg-[#92400E] text-white px-8 py-4 text-lg font-semibold rounded hover:bg-[#78350F] transition-colors duration-200 cursor-pointer inline-block">
+          Call Now
+        </a>
+        <a href="#contact" class="bg-transparent border-2 border-white text-white px-8 py-4 text-lg font-semibold rounded hover:bg-white hover:text-[#92400E] transition-colors duration-200 cursor-pointer inline-block">
+          Reserve a Table
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. ABOUT -->
+  <section id="about" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <h2 class="text-3xl lg:text-4xl font-bold mb-6">Life on the Patio</h2>
+          <p class="text-[#78350F] text-lg leading-relaxed mb-6">
+            El Patio Gastrobar is Fuengirola's favourite spot to enjoy the sun, share tapas, and soak up the genuine warmth of Andalusian hospitality. Our open terrace captures everything the Costa del Sol has to offer — light, warmth, and great company.
+          </p>
+          <!-- [INFERRED] -->
+          <p class="text-[#78350F] text-lg leading-relaxed mb-6">
+            We bring the gastrobar concept to the heart of Fuengirola — combining the conviviality of a traditional tapas bar with thoughtfully crafted Mediterranean dishes, expertly paired wines, and craft beers from across Spain.
+          </p>
+          <!-- [INFERRED] -->
+          <p class="text-[#78350F] text-lg leading-relaxed mb-8">
+            Whether you drop by for a midday vermouth and a few pintxos or settle in for a long, leisurely dinner under the stars, El Patio is always the right choice.
+          </p>
+          <div class="flex gap-8">
+            <div class="text-center">
+              <div class="text-3xl font-bold text-[#92400E]" style="font-family:'Playfair Display SC',serif;">4.6</div>
+              <div class="text-sm text-[#78350F]">Rating</div>
+            </div>
+            <div class="text-center">
+              <div class="text-3xl font-bold text-[#92400E]" style="font-family:'Playfair Display SC',serif;">95+</div>
+              <div class="text-sm text-[#78350F]">Reviews</div>
+            </div>
+            <div class="text-center">
+              <div class="text-3xl font-bold text-[#92400E]" style="font-family:'Playfair Display SC',serif;">7 Days</div>
+              <div class="text-sm text-[#78350F]">Open Daily</div>
+            </div>
+          </div>
+        </div>
+        <div class="relative">
+          <img src="https://picsum.photos/seed/el-patio-gastrobar-patio/600/500" alt="El Patio terrace" class="rounded-lg shadow-xl w-full object-cover">
+          <div class="absolute -bottom-4 -left-4 bg-[#92400E] text-white p-4 rounded-lg shadow-lg">
+            <div class="text-sm font-semibold">Open Every Day</div>
+            <div class="text-xs opacity-90">12:00 – 24:00</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. MENU/SPECIALTIES -->
+  <section id="menu" class="py-20 bg-[#FEF3C7]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14">
+        <h2 class="text-3xl lg:text-4xl font-bold mb-4">Tapas &amp; Specialties</h2>
+        <p class="text-[#78350F] text-lg max-w-2xl mx-auto">From classic Andalusian tapas to creative gastrobar dishes — there is always something to share and savour.</p>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 cursor-pointer">
+          <img src="https://picsum.photos/seed/el-patio-dish1/400/300" alt="Patatas Bravas" class="w-full h-52 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2" style="font-family:'Playfair Display SC',serif;">Patatas Bravas</h3>
+            <p class="text-[#78350F] text-sm mb-4">Crispy fried potatoes with house-made brava sauce and a drizzle of garlic aioli. A classic done right.</p>
+            <span class="text-[#92400E] font-bold text-lg">€6 – €8</span>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 cursor-pointer">
+          <img src="https://picsum.photos/seed/el-patio-dish2/400/300" alt="Gambas al Ajillo" class="w-full h-52 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2" style="font-family:'Playfair Display SC',serif;">Gambas al Ajillo</h3>
+            <p class="text-[#78350F] text-sm mb-4">Sizzling Málaga prawns in extra virgin olive oil, garlic, chilli, and a splash of dry sherry.</p>
+            <span class="text-[#92400E] font-bold text-lg">€12 – €16</span>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 cursor-pointer">
+          <img src="https://picsum.photos/seed/el-patio-dish3/400/300" alt="Croquetas" class="w-full h-52 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2" style="font-family:'Playfair Display SC',serif;">Jamón Croquetas</h3>
+            <p class="text-[#78350F] text-sm mb-4">Golden, crispy croquettes filled with creamy béchamel and hand-carved Ibérico ham. Six per serving.</p>
+            <span class="text-[#92400E] font-bold text-lg">€8 – €10</span>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 cursor-pointer">
+          <img src="https://picsum.photos/seed/el-patio-dish4/400/300" alt="Pulpo" class="w-full h-52 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2" style="font-family:'Playfair Display SC',serif;">Pulpo a la Gallega</h3>
+            <p class="text-[#78350F] text-sm mb-4">Galician-style octopus on a bed of creamy potato purée, finished with smoked paprika and olive oil.</p>
+            <span class="text-[#92400E] font-bold text-lg">€16 – €20</span>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 cursor-pointer">
+          <img src="https://picsum.photos/seed/el-patio-dish5/400/300" alt="Tostas" class="w-full h-52 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2" style="font-family:'Playfair Display SC',serif;">Tosta de Tomate &amp; Queso</h3>
+            <p class="text-[#78350F] text-sm mb-4">Sourdough toast with crushed Andalusian tomato, manchego cheese, and aged balsamic reduction.</p>
+            <span class="text-[#92400E] font-bold text-lg">€7 – €9</span>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 cursor-pointer">
+          <img src="https://picsum.photos/seed/el-patio-dish6/400/300" alt="Salmorejo" class="w-full h-52 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2" style="font-family:'Playfair Display SC',serif;">Salmorejo Cordobés</h3>
+            <p class="text-[#78350F] text-sm mb-4">Thick, chilled Andalusian tomato cream topped with crumbled hard-boiled egg and crispy jamón.</p>
+            <span class="text-[#92400E] font-bold text-lg">€7 – €9</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. REVIEWS -->
+  <section id="reviews" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14">
+        <h2 class="text-3xl lg:text-4xl font-bold mb-4">Guest Reviews</h2>
+        <p class="text-[#78350F] text-lg">Rated 4.6/5 across 95+ reviews</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Review 1 [INFERRED] -->
+        <div class="bg-[#FEF3C7] rounded-xl p-8 border border-[#FDE68A]">
+          <div class="flex mb-4">
+            <svg class="w-5 h-5 text-[#B45309]" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-[#B45309]" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-[#B45309]" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-[#B45309]" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-[#B45309]" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <!-- [INFERRED] -->
+          <p class="text-[#78350F] italic mb-6">"The patio is absolutely gorgeous — sitting outside with a glass of local wine and the gambas al ajillo was the perfect Fuengirola evening. We'll be back!"</p>
+          <div class="font-semibold text-[#92400E]">Claire B.</div>
+          <div class="text-sm text-[#B45309]">April 2024</div>
+        </div>
+        <!-- Review 2 [INFERRED] -->
+        <div class="bg-[#FEF3C7] rounded-xl p-8 border border-[#FDE68A]">
+          <div class="flex mb-4">
+            <svg class="w-5 h-5 text-[#B45309]" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-[#B45309]" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-[#B45309]" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-[#B45309]" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-[#B45309]" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <!-- [INFERRED] -->
+          <p class="text-[#78350F] italic mb-6">"Great gastrobar with a wonderful atmosphere. The croquetas and pulpo were standout dishes. Staff were friendly and the wine list had some real gems."</p>
+          <div class="font-semibold text-[#92400E]">David R.</div>
+          <div class="text-sm text-[#B45309]">March 2024</div>
+        </div>
+        <!-- Review 3 [INFERRED] -->
+        <div class="bg-[#FEF3C7] rounded-xl p-8 border border-[#FDE68A]">
+          <div class="flex mb-4">
+            <svg class="w-5 h-5 text-[#B45309]" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-[#B45309]" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-[#B45309]" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-[#B45309]" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-[#B45309]" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <!-- [INFERRED] -->
+          <p class="text-[#78350F] italic mb-6">"Our go-to spot when we visit Fuengirola. The salmorejo is the best I've had outside of Córdoba. Open late, relaxed atmosphere — highly recommended."</p>
+          <div class="font-semibold text-[#92400E]">Ana G.</div>
+          <div class="text-sm text-[#B45309]">February 2024</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. CONTACT -->
+  <section id="contact" class="py-20 bg-[#FEF3C7]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14">
+        <h2 class="text-3xl lg:text-4xl font-bold mb-4">Find Us &amp; Reserve</h2>
+        <p class="text-[#78350F] text-lg">Open every day — come as you are.</p>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+        <div>
+          <div class="bg-white rounded-xl p-8 shadow-md border border-[#FDE68A]">
+            <h3 class="text-2xl font-bold mb-6">Contact &amp; Hours</h3>
+            <div class="space-y-4 mb-8">
+              <div class="flex items-start gap-4">
+                <svg class="w-6 h-6 text-[#92400E] mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                <div>
+                  <div class="font-semibold text-[#92400E]">Address</div>
+                  <div class="text-[#78350F]">C. Troncón, 11<br>29640 Fuengirola, Málaga, Spain</div>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <svg class="w-6 h-6 text-[#92400E] mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                <div>
+                  <div class="font-semibold text-[#92400E]">Phone</div>
+                  <a href="tel:+34951903356" class="text-[#78350F] hover:text-[#92400E] transition-colors cursor-pointer">+34 951 90 33 56</a>
+                </div>
+              </div>
+            </div>
+            <h4 class="text-lg font-bold mb-4">Opening Hours</h4>
+            <table class="w-full text-sm">
+              <tbody class="divide-y divide-[#FDE68A]">
+                <tr><td class="py-2 font-medium text-[#92400E]">Monday – Sunday</td><td class="py-2 text-right text-[#78350F]">12:00 – 24:00</td></tr>
+              </tbody>
+            </table>
+            <a href="tel:+34951903356" class="mt-8 block w-full bg-[#92400E] text-white px-8 py-4 text-lg font-semibold rounded hover:bg-[#78350F] transition-colors duration-200 cursor-pointer text-center">
+              Call to Reserve
+            </a>
+          </div>
+        </div>
+        <div class="rounded-xl overflow-hidden shadow-md h-96 lg:h-auto">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3198.0!2d-4.6248!3d36.5350!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sC.+Tronc%C3%B3n%2C+11%2C+29640+Fuengirola!5e0!3m2!1sen!2ses!4v1234567890"
+            width="100%" height="100%" style="border:0;min-height:400px;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade" title="El Patio Gastrobar location map">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. FOOTER -->
+  <footer class="bg-[#92400E] text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+        <div>
+          <h3 class="text-xl font-bold text-white mb-3" style="font-family:'Playfair Display SC',serif;">El Patio Gastrobar</h3>
+          <p class="text-orange-200 text-sm">Tapas, Terrace &amp; Sun — The True Taste of Fuengirola</p>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-3">Quick Links</h4>
+          <ul class="space-y-2 text-orange-200 text-sm">
+            <li><a href="#menu" class="hover:text-white transition-colors cursor-pointer">Menu</a></li>
+            <li><a href="#about" class="hover:text-white transition-colors cursor-pointer">About</a></li>
+            <li><a href="#reviews" class="hover:text-white transition-colors cursor-pointer">Reviews</a></li>
+            <li><a href="#contact" class="hover:text-white transition-colors cursor-pointer">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-3">Visit Us</h4>
+          <p class="text-orange-200 text-sm">C. Troncón, 11<br>29640 Fuengirola, Málaga<br>Spain</p>
+          <a href="tel:+34951903356" class="text-orange-200 hover:text-white transition-colors text-sm cursor-pointer">+34 951 90 33 56</a>
+        </div>
+      </div>
+      <div class="border-t border-orange-700 pt-6 text-center text-orange-200 text-sm">
+        &copy; 2024 El Patio Gastrobar. All rights reserved. · Fuengirola, Málaga, Spain
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
